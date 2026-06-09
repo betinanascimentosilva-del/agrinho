@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200..1000&display=swap" rel="stylesheet">
+    <title>Calculadora de Consumo de Água - Agrinho</title>
+</head>
+<body>
+
+<main class="container">
+    <h1>💧 Calculadora de Consumo de Água</h1>
+
+    <p>
+        Descubra quanto de água sua família consome por mês e veja
+        quanto pode economizar adotando hábitos sustentáveis.
+    </p>
+
+    <div class="formulario">
+        <label>Pessoas na residência:</label>
+        <input type="number" id="pessoas" min="1">
+
+        <label>Banhos por dia (por pessoa):</label>
+        <input type="number" id="banhos" min="0">
+
+        <label>Tempo médio de banho (minutos):</label>
+        <input type="number" id="tempoBanho" min="0">
+
+        <button onclick="calcular()">Calcular Consumo</button>
+    </div>
+
+    <div id="resultado"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
